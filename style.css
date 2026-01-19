@@ -1,0 +1,81 @@
+body {
+    background-image: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+        url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-transform: uppercase;
+}
+
+.countdown-wrapper {
+    text-align: center;
+}
+
+.title {
+    font-size: 24px;
+    letter-spacing: 12px;
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+#clock {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.unit-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100px; /* Keeps layout stable */
+}
+
+.number {
+    font-size: 80px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.label {
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 15px;
+    color: #fff; /* Dimmer text for labels */
+}
+
+.separator {
+    font-size: 60px;
+    font-weight: 800;
+    padding: 0 10px;
+    color: #fff; /* Darker colons like the image */
+}
+
+/* "Watch Live" Button Style */
+.bottom-left {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    border: 1px solid #333;
+}
+
+.dot {
+    height: 8px;
+    width: 8px;
+    background-color: #888;
+    border-radius: 50%;
+    margin-right: 8px;
+}
